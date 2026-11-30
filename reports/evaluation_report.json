@@ -1,0 +1,743 @@
+{
+  "best_model": "isolation_forest",
+  "best_params": {
+    "n_estimators": 100,
+    "contamination": 0.06,
+    "max_features": 0.8
+  },
+  "best_metrics": {
+    "precision": 0.7536,
+    "recall": 0.6667,
+    "f1": 0.7075,
+    "anomaly_detection_rate": 0.6667,
+    "confusion_matrix": [
+      [
+        1105,
+        17
+      ],
+      [
+        26,
+        52
+      ]
+    ],
+    "support_normal": 1122,
+    "support_anomaly": 78
+  },
+  "all_candidates": [
+    {
+      "model": "isolation_forest",
+      "label": "n_estimators=100, contamination=0.04, max_features=0.8",
+      "params": {
+        "n_estimators": 100,
+        "contamination": 0.04,
+        "max_features": 0.8
+      },
+      "metrics": {
+        "precision": 0.8235,
+        "recall": 0.5385,
+        "f1": 0.6512,
+        "anomaly_detection_rate": 0.5385,
+        "confusion_matrix": [
+          [
+            1113,
+            9
+          ],
+          [
+            36,
+            42
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    },
+    {
+      "model": "isolation_forest",
+      "label": "n_estimators=100, contamination=0.04, max_features=1.0",
+      "params": {
+        "n_estimators": 100,
+        "contamination": 0.04,
+        "max_features": 1.0
+      },
+      "metrics": {
+        "precision": 0.8,
+        "recall": 0.5641,
+        "f1": 0.6617,
+        "anomaly_detection_rate": 0.5641,
+        "confusion_matrix": [
+          [
+            1111,
+            11
+          ],
+          [
+            34,
+            44
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    },
+    {
+      "model": "isolation_forest",
+      "label": "n_estimators=100, contamination=0.06, max_features=0.8",
+      "params": {
+        "n_estimators": 100,
+        "contamination": 0.06,
+        "max_features": 0.8
+      },
+      "metrics": {
+        "precision": 0.7536,
+        "recall": 0.6667,
+        "f1": 0.7075,
+        "anomaly_detection_rate": 0.6667,
+        "confusion_matrix": [
+          [
+            1105,
+            17
+          ],
+          [
+            26,
+            52
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    },
+    {
+      "model": "isolation_forest",
+      "label": "n_estimators=100, contamination=0.06, max_features=1.0",
+      "params": {
+        "n_estimators": 100,
+        "contamination": 0.06,
+        "max_features": 1.0
+      },
+      "metrics": {
+        "precision": 0.7324,
+        "recall": 0.6667,
+        "f1": 0.698,
+        "anomaly_detection_rate": 0.6667,
+        "confusion_matrix": [
+          [
+            1103,
+            19
+          ],
+          [
+            26,
+            52
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    },
+    {
+      "model": "isolation_forest",
+      "label": "n_estimators=100, contamination=0.08, max_features=0.8",
+      "params": {
+        "n_estimators": 100,
+        "contamination": 0.08,
+        "max_features": 0.8
+      },
+      "metrics": {
+        "precision": 0.551,
+        "recall": 0.6923,
+        "f1": 0.6136,
+        "anomaly_detection_rate": 0.6923,
+        "confusion_matrix": [
+          [
+            1078,
+            44
+          ],
+          [
+            24,
+            54
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    },
+    {
+      "model": "isolation_forest",
+      "label": "n_estimators=100, contamination=0.08, max_features=1.0",
+      "params": {
+        "n_estimators": 100,
+        "contamination": 0.08,
+        "max_features": 1.0
+      },
+      "metrics": {
+        "precision": 0.5455,
+        "recall": 0.6923,
+        "f1": 0.6102,
+        "anomaly_detection_rate": 0.6923,
+        "confusion_matrix": [
+          [
+            1077,
+            45
+          ],
+          [
+            24,
+            54
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    },
+    {
+      "model": "isolation_forest",
+      "label": "n_estimators=200, contamination=0.04, max_features=0.8",
+      "params": {
+        "n_estimators": 200,
+        "contamination": 0.04,
+        "max_features": 0.8
+      },
+      "metrics": {
+        "precision": 0.84,
+        "recall": 0.5385,
+        "f1": 0.6562,
+        "anomaly_detection_rate": 0.5385,
+        "confusion_matrix": [
+          [
+            1114,
+            8
+          ],
+          [
+            36,
+            42
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    },
+    {
+      "model": "isolation_forest",
+      "label": "n_estimators=200, contamination=0.04, max_features=1.0",
+      "params": {
+        "n_estimators": 200,
+        "contamination": 0.04,
+        "max_features": 1.0
+      },
+      "metrics": {
+        "precision": 0.8333,
+        "recall": 0.5769,
+        "f1": 0.6818,
+        "anomaly_detection_rate": 0.5769,
+        "confusion_matrix": [
+          [
+            1113,
+            9
+          ],
+          [
+            33,
+            45
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    },
+    {
+      "model": "isolation_forest",
+      "label": "n_estimators=200, contamination=0.06, max_features=0.8",
+      "params": {
+        "n_estimators": 200,
+        "contamination": 0.06,
+        "max_features": 0.8
+      },
+      "metrics": {
+        "precision": 0.7246,
+        "recall": 0.641,
+        "f1": 0.6803,
+        "anomaly_detection_rate": 0.641,
+        "confusion_matrix": [
+          [
+            1103,
+            19
+          ],
+          [
+            28,
+            50
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    },
+    {
+      "model": "isolation_forest",
+      "label": "n_estimators=200, contamination=0.06, max_features=1.0",
+      "params": {
+        "n_estimators": 200,
+        "contamination": 0.06,
+        "max_features": 1.0
+      },
+      "metrics": {
+        "precision": 0.6933,
+        "recall": 0.6667,
+        "f1": 0.6797,
+        "anomaly_detection_rate": 0.6667,
+        "confusion_matrix": [
+          [
+            1099,
+            23
+          ],
+          [
+            26,
+            52
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    },
+    {
+      "model": "isolation_forest",
+      "label": "n_estimators=200, contamination=0.08, max_features=0.8",
+      "params": {
+        "n_estimators": 200,
+        "contamination": 0.08,
+        "max_features": 0.8
+      },
+      "metrics": {
+        "precision": 0.5464,
+        "recall": 0.6795,
+        "f1": 0.6057,
+        "anomaly_detection_rate": 0.6795,
+        "confusion_matrix": [
+          [
+            1078,
+            44
+          ],
+          [
+            25,
+            53
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    },
+    {
+      "model": "isolation_forest",
+      "label": "n_estimators=200, contamination=0.08, max_features=1.0",
+      "params": {
+        "n_estimators": 200,
+        "contamination": 0.08,
+        "max_features": 1.0
+      },
+      "metrics": {
+        "precision": 0.5294,
+        "recall": 0.6923,
+        "f1": 0.6,
+        "anomaly_detection_rate": 0.6923,
+        "confusion_matrix": [
+          [
+            1074,
+            48
+          ],
+          [
+            24,
+            54
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    },
+    {
+      "model": "local_outlier_factor",
+      "label": "n_neighbors=10, contamination=0.04",
+      "params": {
+        "n_neighbors": 10,
+        "contamination": 0.04
+      },
+      "metrics": {
+        "precision": 0.0938,
+        "recall": 0.0769,
+        "f1": 0.0845,
+        "anomaly_detection_rate": 0.0769,
+        "confusion_matrix": [
+          [
+            1064,
+            58
+          ],
+          [
+            72,
+            6
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    },
+    {
+      "model": "local_outlier_factor",
+      "label": "n_neighbors=10, contamination=0.06",
+      "params": {
+        "n_neighbors": 10,
+        "contamination": 0.06
+      },
+      "metrics": {
+        "precision": 0.0814,
+        "recall": 0.0897,
+        "f1": 0.0854,
+        "anomaly_detection_rate": 0.0897,
+        "confusion_matrix": [
+          [
+            1043,
+            79
+          ],
+          [
+            71,
+            7
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    },
+    {
+      "model": "local_outlier_factor",
+      "label": "n_neighbors=10, contamination=0.08",
+      "params": {
+        "n_neighbors": 10,
+        "contamination": 0.08
+      },
+      "metrics": {
+        "precision": 0.0714,
+        "recall": 0.1026,
+        "f1": 0.0842,
+        "anomaly_detection_rate": 0.1026,
+        "confusion_matrix": [
+          [
+            1018,
+            104
+          ],
+          [
+            70,
+            8
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    },
+    {
+      "model": "local_outlier_factor",
+      "label": "n_neighbors=20, contamination=0.04",
+      "params": {
+        "n_neighbors": 20,
+        "contamination": 0.04
+      },
+      "metrics": {
+        "precision": 0.2838,
+        "recall": 0.2692,
+        "f1": 0.2763,
+        "anomaly_detection_rate": 0.2692,
+        "confusion_matrix": [
+          [
+            1069,
+            53
+          ],
+          [
+            57,
+            21
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    },
+    {
+      "model": "local_outlier_factor",
+      "label": "n_neighbors=20, contamination=0.06",
+      "params": {
+        "n_neighbors": 20,
+        "contamination": 0.06
+      },
+      "metrics": {
+        "precision": 0.2527,
+        "recall": 0.2949,
+        "f1": 0.2722,
+        "anomaly_detection_rate": 0.2949,
+        "confusion_matrix": [
+          [
+            1054,
+            68
+          ],
+          [
+            55,
+            23
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    },
+    {
+      "model": "local_outlier_factor",
+      "label": "n_neighbors=20, contamination=0.08",
+      "params": {
+        "n_neighbors": 20,
+        "contamination": 0.08
+      },
+      "metrics": {
+        "precision": 0.2087,
+        "recall": 0.3077,
+        "f1": 0.2487,
+        "anomaly_detection_rate": 0.3077,
+        "confusion_matrix": [
+          [
+            1031,
+            91
+          ],
+          [
+            54,
+            24
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    },
+    {
+      "model": "local_outlier_factor",
+      "label": "n_neighbors=35, contamination=0.04",
+      "params": {
+        "n_neighbors": 35,
+        "contamination": 0.04
+      },
+      "metrics": {
+        "precision": 0.3659,
+        "recall": 0.3846,
+        "f1": 0.375,
+        "anomaly_detection_rate": 0.3846,
+        "confusion_matrix": [
+          [
+            1070,
+            52
+          ],
+          [
+            48,
+            30
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    },
+    {
+      "model": "local_outlier_factor",
+      "label": "n_neighbors=35, contamination=0.06",
+      "params": {
+        "n_neighbors": 35,
+        "contamination": 0.06
+      },
+      "metrics": {
+        "precision": 0.3241,
+        "recall": 0.4487,
+        "f1": 0.3763,
+        "anomaly_detection_rate": 0.4487,
+        "confusion_matrix": [
+          [
+            1049,
+            73
+          ],
+          [
+            43,
+            35
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    },
+    {
+      "model": "local_outlier_factor",
+      "label": "n_neighbors=35, contamination=0.08",
+      "params": {
+        "n_neighbors": 35,
+        "contamination": 0.08
+      },
+      "metrics": {
+        "precision": 0.3136,
+        "recall": 0.4744,
+        "f1": 0.3776,
+        "anomaly_detection_rate": 0.4744,
+        "confusion_matrix": [
+          [
+            1041,
+            81
+          ],
+          [
+            41,
+            37
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    },
+    {
+      "model": "one_class_svm",
+      "label": "nu=0.04, gamma=scale",
+      "params": {
+        "nu": 0.04,
+        "gamma": "scale"
+      },
+      "metrics": {
+        "precision": 0.5056,
+        "recall": 0.5769,
+        "f1": 0.5389,
+        "anomaly_detection_rate": 0.5769,
+        "confusion_matrix": [
+          [
+            1078,
+            44
+          ],
+          [
+            33,
+            45
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    },
+    {
+      "model": "one_class_svm",
+      "label": "nu=0.04, gamma=auto",
+      "params": {
+        "nu": 0.04,
+        "gamma": "auto"
+      },
+      "metrics": {
+        "precision": 0.5056,
+        "recall": 0.5769,
+        "f1": 0.5389,
+        "anomaly_detection_rate": 0.5769,
+        "confusion_matrix": [
+          [
+            1078,
+            44
+          ],
+          [
+            33,
+            45
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    },
+    {
+      "model": "one_class_svm",
+      "label": "nu=0.06, gamma=scale",
+      "params": {
+        "nu": 0.06,
+        "gamma": "scale"
+      },
+      "metrics": {
+        "precision": 0.5,
+        "recall": 0.641,
+        "f1": 0.5618,
+        "anomaly_detection_rate": 0.641,
+        "confusion_matrix": [
+          [
+            1072,
+            50
+          ],
+          [
+            28,
+            50
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    },
+    {
+      "model": "one_class_svm",
+      "label": "nu=0.06, gamma=auto",
+      "params": {
+        "nu": 0.06,
+        "gamma": "auto"
+      },
+      "metrics": {
+        "precision": 0.5,
+        "recall": 0.641,
+        "f1": 0.5618,
+        "anomaly_detection_rate": 0.641,
+        "confusion_matrix": [
+          [
+            1072,
+            50
+          ],
+          [
+            28,
+            50
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    },
+    {
+      "model": "one_class_svm",
+      "label": "nu=0.08, gamma=scale",
+      "params": {
+        "nu": 0.08,
+        "gamma": "scale"
+      },
+      "metrics": {
+        "precision": 0.4954,
+        "recall": 0.6923,
+        "f1": 0.5775,
+        "anomaly_detection_rate": 0.6923,
+        "confusion_matrix": [
+          [
+            1067,
+            55
+          ],
+          [
+            24,
+            54
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    },
+    {
+      "model": "one_class_svm",
+      "label": "nu=0.08, gamma=auto",
+      "params": {
+        "nu": 0.08,
+        "gamma": "auto"
+      },
+      "metrics": {
+        "precision": 0.4954,
+        "recall": 0.6923,
+        "f1": 0.5775,
+        "anomaly_detection_rate": 0.6923,
+        "confusion_matrix": [
+          [
+            1067,
+            55
+          ],
+          [
+            24,
+            54
+          ]
+        ],
+        "support_normal": 1122,
+        "support_anomaly": 78
+      }
+    }
+  ],
+  "generated_at_utc": "2026-11-26T07:22:55.351182+00:00"
+}

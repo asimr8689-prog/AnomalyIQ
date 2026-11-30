@@ -1,0 +1,55 @@
+{
+  "model_name": "isolation_forest",
+  "model_params": {
+    "n_estimators": 100,
+    "contamination": 0.06,
+    "max_features": 0.8
+  },
+  "feature_columns": [
+    "temperature_c",
+    "vibration_mm_s",
+    "pressure_bar",
+    "rotational_speed_rpm",
+    "operating_load_pct",
+    "temperature_c_roll_mean",
+    "temperature_c_roll_std",
+    "temperature_c_delta",
+    "vibration_mm_s_roll_mean",
+    "vibration_mm_s_roll_std",
+    "vibration_mm_s_delta",
+    "pressure_bar_roll_mean",
+    "pressure_bar_roll_std",
+    "pressure_bar_delta",
+    "rotational_speed_rpm_roll_mean",
+    "rotational_speed_rpm_roll_std",
+    "rotational_speed_rpm_delta",
+    "operating_load_pct_roll_mean",
+    "operating_load_pct_roll_std",
+    "operating_load_pct_delta",
+    "vibration_per_speed",
+    "temp_per_load"
+  ],
+  "rolling_window": 5,
+  "trained_at_utc": "2026-11-26T07:22:55.350846+00:00",
+  "n_train_rows": 4800,
+  "n_validation_rows": 1200,
+  "validation_metrics": {
+    "precision": 0.7536,
+    "recall": 0.6667,
+    "f1": 0.7075,
+    "anomaly_detection_rate": 0.6667,
+    "confusion_matrix": [
+      [
+        1105,
+        17
+      ],
+      [
+        26,
+        52
+      ]
+    ],
+    "support_normal": 1122,
+    "support_anomaly": 78
+  },
+  "notes": "Ground-truth labels were used only to score candidates on the validation split and select hyperparameters; they were never part of the training feature matrix."
+}
