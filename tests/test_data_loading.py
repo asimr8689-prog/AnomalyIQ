@@ -27,6 +27,14 @@ def test_validate_dataframe_rejects_nan(small_sensor_df):
         validate_dataframe(bad)
 
 
+@pytest.mark.parametrize("bad_value", [float("inf"), float("-inf")])
+def test_validate_dataframe_rejects_infinite(small_sensor_df, bad_value):
+    bad = small_sensor_df.copy()
+    bad.loc[3, "pressure_bar"] = bad_value
+    with pytest.raises(DataValidationError, match="infinite"):
+        validate_dataframe(bad)
+
+
 def test_validate_dataframe_rejects_non_numeric(small_sensor_df):
     bad = small_sensor_df.copy()
     bad["pressure_bar"] = bad["pressure_bar"].astype(str)

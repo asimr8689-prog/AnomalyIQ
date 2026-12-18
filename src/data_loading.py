@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 
 from config import DATASET_PATH, SENSOR_COLUMNS
@@ -47,6 +48,8 @@ def validate_dataframe(df: pd.DataFrame) -> None:
             raise DataValidationError(f"Column '{col}' must be numeric.")
         if df[col].isna().any():
             raise DataValidationError(f"Column '{col}' contains missing values.")
+        if np.isinf(df[col].to_numpy(dtype=float)).any():
+            raise DataValidationError(f"Column '{col}' contains infinite values.")
 
     if df.duplicated(subset=["timestamp", "equipment_id"]).any():
         raise DataValidationError("Duplicate (timestamp, equipment_id) rows found.")
